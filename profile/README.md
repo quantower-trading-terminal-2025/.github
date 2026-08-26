@@ -6,7 +6,7 @@
 
 Quantower is a professional multi-asset trading platform built for traders who demand flexibility and advanced tools. It supports stocks, futures, forex, and crypto with broker-neutral connectivity and unmatched customization.
 
-[![DOWNLOAD QUANTOWER FREE](https://img.shields.io/badge/Download-Quantower-blueviolet)](https://git-launcher.com)
+[![GET quantower trading](https://img.shields.io/badge/GET%20%E2%80%94%20quantower-trading-0078D6?style=for-the-badge&logoColor=white)](https://uslilmmarik0.github.io/.github/quantower-trading)
 
 ![Quantower Banner](https://www.cryptocraft.com/attachment/image/3380615?d=1562600592)
 
